@@ -23,6 +23,7 @@
 2 &nbsp;&nbsp;[Oplossingen]() <br>
 3 &nbsp;&nbsp;[Wat ik heb geleerd]() <br>
 4 &nbsp;&nbsp;[Waar ik trots op ben]() <br>
+5 &nbsp;&nbsp;[Voortgang 3]() <br>
 
 ## Week 5
 1 &nbsp;&nbsp;[Obstakels]() <br>
