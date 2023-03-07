@@ -1,9 +1,8 @@
 
 
 ## Week 1
-1 &nbsp;&nbsp;[Introductie]() <br>
-2 &nbsp;&nbsp;[Mijn plan]() <br>
-3 &nbsp;&nbsp;[Breakdown sketch]() <br>
+1 &nbsp;&nbsp;[Mijn plan]() <br>
+2 &nbsp;&nbsp;[Breakdown sketch]() <br>
 
 ## Week 2
 1 &nbsp;&nbsp;[Obstakels]() <br>
