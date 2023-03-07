@@ -25,5 +25,9 @@
 3 &nbsp;&nbsp;[Wat ik heb geleerd]() <br>
 4 &nbsp;&nbsp;[Waar ik trots op ben]() <br>
 
-## Week 4
-3 &nbsp;&nbsp;[Eindbeoordeling]() <br>
+## Week 5
+1 &nbsp;&nbsp;[Obstakels]() <br>
+2 &nbsp;&nbsp;[Oplossingen]() <br>
+3 &nbsp;&nbsp;[Wat ik heb geleerd]() <br>
+4 &nbsp;&nbsp;[Waar ik trots op ben]() <br>
+5 &nbsp;&nbsp;[Eindbeoordeling]() <br>
