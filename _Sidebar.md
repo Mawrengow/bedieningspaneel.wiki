@@ -1,35 +1,16 @@
 
 
 ## Week 1
-1 &nbsp;&nbsp;[Introduction]() <br>
-2 &nbsp;&nbsp;[User Story]() <br>
-3 &nbsp;&nbsp;[User Interface Design]() <br>
-4 &nbsp;&nbsp;[Wire Flow]() <br>
-5 &nbsp;&nbsp;[Weekly Nerd 1]() <br>
-6 &nbsp;&nbsp;[Progress Discussion]() <br>
+1 &nbsp;&nbsp;[Introductie]() <br>
+2 &nbsp;&nbsp;[Mijn plan]() <br>
+3 &nbsp;&nbsp;[Breakdown sketch]() <br>
 
 ## Week 2
-1&nbsp;&nbsp;[Implementing Hash Routing]() <br>
-2&nbsp;&nbsp;[Implementing ES Modules]() <br>
-3&nbsp;&nbsp;[Wireflow Including States]() <br>
-4&nbsp;&nbsp;[Control Flow]() <br>
-5&nbsp;&nbsp;[Activity Diagram]() <br>
-6&nbsp;&nbsp;[Weekly Nerd 2]() <br>
-7&nbsp;&nbsp;[Progress Discussion]() <br>
+3 &nbsp;&nbsp;[Voortgang 1]() <br>
+
 
 ## Week 3
-1 &nbsp;&nbsp;[✵]() <br>
-2 &nbsp;&nbsp;[✵]() <br>
-3 &nbsp;&nbsp;[✵]() <br>
-4 &nbsp;&nbsp;[✵]() <br>
-5 &nbsp;&nbsp;[✵]() <br>
+3 &nbsp;&nbsp;[Voortgang 2]() <br>
 
 ## Week 4
-1 &nbsp;&nbsp;[✵]() <br>
-2 &nbsp;&nbsp;[✵]() <br>
-3 &nbsp;&nbsp;[✵]() <br>
-4 &nbsp;&nbsp;[✵]() <br>
-5 &nbsp;&nbsp;[✵]() <br>
-
-## Archief,
-! &nbsp; [Tijdelijk proces week 1](https://github.com/Marengd/kwoot/wiki/Week-1-Bulk) <br>
+3 &nbsp;&nbsp;[Eindbeoordeling]() <br>
