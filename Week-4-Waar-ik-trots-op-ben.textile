@@ -7,7 +7,7 @@ Lorem ipsum sit dolor amet.
 <br>
 <br>
 
-<h4> 1 </h4>
+<h4> Week 4, Waar ik trots op ben 1 </h4>
 <h2> Opgebouwd vanuit verlopen, in plaats van paden
 <p> Wat ik tijdens het vak 'CSS to the rescue' belangrijk vond, is dat ik niet moet denken in termen van "Hoe bouw ik dit component?", maar in termen van "Hoe bouw ik dit component modulair?". 
 
