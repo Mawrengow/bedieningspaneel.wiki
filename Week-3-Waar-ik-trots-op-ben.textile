@@ -8,7 +8,7 @@ In het hoofdstuk, "Waar ik trots op ben", deel ik de momenten waarop ik tijdens 
 
 <h4> Week 3, Waar ik trots op ben 1 </h4>
 <h2> Opgebouwd met gradients </h2>
-<p> Nadat we erachter zijn gekomen dat het motion path niet responsive is, stortte voor mijn gevoel mijn gehele project in elkaar. Zo is het onderdeel van het proces, maar voelt het alsof ik geen vooruitgang heb geboekt. Iets waar ik trots op ben is dat ik in korte tijd met <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient">' Linear gradients '</a> en <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/mask">' CSS mask '</a> de looping op heb weten te bouwen. Hierdoor heb ik de technische uitdaging kunnen overwinnen en mijn vaardigheden op het gebied van CSS kunnen verbeteren. </p>
+<p> Nadat we erachter zijn gekomen dat het motion path niet responsive is, stortte voor mijn gevoel mijn gehele project in elkaar. Zo is het onderdeel van het proces, maar voelt het alsof ik geen vooruitgang heb geboekt. Iets waar ik trots op ben is dat ik in korte tijd met Linear gradients en CSS Mask de looping op heb weten te bouwen. Hierdoor heb ik de technische uitdaging kunnen overwinnen en mijn vaardigheden op het gebied van CSS kunnen verbeteren. </p>
 
 <br>
 
