@@ -1,1 +1,46 @@
-Temporary
+<h1>Breakdown Sketch</h1>
+<p>
+Lorem ipsum sit dolor amet.
+</p>
+
+<br>
+<br>
+
+<h2> Geheel
+<p> Lorem ipsum sit dolor amet. </p>
+
+<br>
+<br>
+
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week-1/inspo.png!
+
+<br>
+<br>
+<br>
+<br>
+
+<h2> Opgedeeld
+<p> Lorem ipsum sit dolor amet. </p>
+
+<br>
+<br>
+
+!https://github.com/Marengd/kwoot/blob/main/docs/assets/images/week-1/inspo.png!
+
+<br>
+<br>
+<br>
+<br>
+
+<h2> Achtergrond </h2>
+<p> Lorem ipsum sit dolor amet. </p>
+
+<br>
+<br>
+
+<h2> Bergen </h2>
+
+
+
+
+
