@@ -7,7 +7,7 @@ Lorem ipsum sit dolor amet.
 <br>
 <br>
 
-<h4> 1 </h4>
+<h4> Week 3, Aankomende uitdaging 1 </h4>
 <h2> Inham, standaard van de looping
 <p> Nu de looping staat, is mijn eerstvolgende doel om de steunpilaren en spijlen van de achtbaan eronder te plaatsen. De grootste uitdaging ligt niet zozeer bij het positioneren van de looping op de standaard, maar bij het maken van een inham in de standaard waar de looping perfect in past, zodat je nog steeds door alle open ruimtes kunt kijken. </p>
 
