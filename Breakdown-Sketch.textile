@@ -22,7 +22,9 @@ Een Breakdown Schets is hierbij een handig hulpmiddel omdat het helpt om te begr
 <br>
 
 <h2> Opgedeeld
-<p> Lorem ipsum sit dolor amet. </p>
+<p> Nu we weten uit welke lagen het decor bestaat, vind ik het prettig om deze afzonderlijk te analyseren. Hoewel alle lagen een geheel vormen, heeft iedere laag een andere opbouw. Tijdens deze analyse probeer ik niet direct vast te stellen uit welke elementen een laag moet bestaan. In plaats daarvan geef ik mezelf een denkrichting. 
+
+Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik een andere manier moet gebruiken om mijn doel te bereiken. </p>
 
 <br>
 
@@ -34,7 +36,7 @@ Een Breakdown Schets is hierbij een handig hulpmiddel omdat het helpt om te begr
 <br>
 
 <h2> Achtergrond </h2>
-<p> Lorem ipsum sit dolor amet. </p>
+<p> We verdelen het decor in een voorgrond en achtergrond. Onder de achtergrond vallen de bergen en de baan van de achtbaan in de verte. </p>
 
 <br>
 <br>
