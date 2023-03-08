@@ -5,7 +5,7 @@
 <br>
 <br>
 
-<h4> 1 </h4>
+<h4> Week 3, Oplossing 1 </h4>
 <h2> Zonder motion path, met transform
 <p> In week 3 hebben we helaas ontdekt dat het animeren van de achtbaan op het pad van de looping als SVG niet werkt zoals we voor ogen hadden. Daarom heb ik besloten om met 'Transform' een DIV om zijn eigen as te draaien, zodat we zonder motion path toch het gewenste resultaat kunnen bereiken en het effect van een achtbaankar die door een looping rijdt kunnen creëren. </p>
 
