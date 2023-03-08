@@ -20,3 +20,14 @@ Zo had ik er bijvoorbeeld voor kunnen kiezen om de gehele looping te tekenen in 
 
 <br>
 <br>
+
+<h4> Week 4, Waar ik trots op ben 2 </h4>
+<h2> Worm ' organisch ' animeren
+<p> Na het opbouwen van de worm vanuit een DIV, ontdekte ik dat ik deze als SVG moest exporteren om hem organisch te kunnen animeren. Door te experimenteren ben ik een stap dichterbij gekomen en is het me gelukt om het lichaam van de worm op een 'natuurlijke' manier te buigen. </p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
