@@ -8,7 +8,7 @@ In het hoofdstuk 'Voortgang' zal ik je op de hoogte brengen van de huidige voort
 <br>
 
 <h2> Voortgang 2
-<p>  Dit is waar we staan, aan het eind van week 3. Ik heb de looping zelf, zonder standaard, samen met de kar van de achtbaan in de looping. Ik heb al geëxperimenteerd met interactie door gebruik te maken van de <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/:has">:has() Pseudo Selector</a> en zo ervoor te zorgen dat de achtbaan begint te rijden zodra de checkbox is aangevinkt. </p>
+<p>  Dit is waar we staan, aan het eind van week 3. Ik heb de looping zelf, zonder standaard, samen met de kar van de achtbaan in de looping. Ik heb al geëxperimenteerd met interactie door gebruik te maken van de :has() Pseudo Selector om ervoor te zorgen dat de achtbaan begint te rijden zodra de checkbox is aangevinkt. </p>
 
 <br>
 
