@@ -42,7 +42,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 <br>
 
 <h2> Bergen </h2>
-<p> Lorem ipsum sit dolor amet. </p>
+<p> Om de bergen op de achtergrond te kunnen realiseren met HTML en CSS, zou ik kiezen voor een SVG. Ik kan deze SVG zelf tekenen in Illustrator met behulp van de 'Pen tool' en deze vervolgens exporteren als HTML. Vervolgens kan ik met CSS de 'fill' aanpassen naar de gewenste kleur, waardoor ik de vrijheid heb om het ontwerp verder te verfijnen. </p>
 
 <br>
 
@@ -52,7 +52,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 <br>
 
 <h2> Achtbaan </h2>
-<p> Lorem ipsum sit dolor amet. </p>
+<p> Het creëren van de achtbaan in de verte met alleen HTML en CSS kan een uitdaging zijn. Het maken van de verticale lijnen is bijvoorbeeld relatief eenvoudig met een 'linear gradient', maar de golvende lijn is een ander verhaal. Om het mezelf zo makkelijk mogelijk te maken, besluit ik om de volledige vorm in Illustrator te tekenen met de 'pen tool' en deze vervolgens als SVG te exporteren. Door deze SVG in mijn HTML-bestand te plaatsen, heb ik met CSS genoeg aanpassingsmogelijkheden. Dit zou met een .jpg of .png-bestand niet mogelijk zijn. </p>
 
 <br>
 
@@ -64,7 +64,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 <br>
 
 <h2> Voorgrond </h2>
-<p> Lorem ipsum sit dolor amet </p>
+<p>We verdelen het decor in een voorgrond en achtergrond, onder de voorgrond valt de looping en de inhoud van de looping.</p>
 
 <br>
 <br>
@@ -79,7 +79,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 <br>
 <br>
 
-<h2> Standaad </h2>
+<h2> Standaard </h2>
 <p> Lorem ipsum sit dolor amet. </p>
 
 <br>
