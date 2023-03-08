@@ -7,7 +7,7 @@ Lorem ipsum sit dolor amet.
 <br>
 <br>
 
-<h2> Voortgang 1
+<h2> Voortgang 2
 <p> Lorem ipsum sit dolor amet. </p>
 
 <br>
