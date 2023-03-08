@@ -1,0 +1,27 @@
+<p>
+Lorem ipsum sit dolor amet.
+<p>
+
+<br>
+<br>
+<br>
+<br>
+
+<h4> 1 </h4>
+<h2> Naam Trots
+<p> Nadat we erachter zijn gekomen dat het motion path niet responsive is, stortte voor mijn gevoel mijn gehele project in elkaar. Zo is het onderdeel van het proces, maar voelt het alsof ik geen vooruitgang heb geboekt. Iets waar ik trots op ben is dat ik in korte tijd met <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/gradient/linear-gradient">' linear gradients '</a> en <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/mask">' CSS Mask '</a> de looping op heb weten te bouwen. Hierdoor heb ik de technische uitdaging kunnen overwinnen en mijn vaardigheden op het gebied van CSS kunnen verbeteren. </p>
+
+<br>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+
+<br>
+<br>
+
+
+
+
+
+
+
+
