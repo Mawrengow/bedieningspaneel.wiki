@@ -1,5 +1,5 @@
 <p>
-Lorem ipsum sit dolor amet.
+In het hoofdstuk "Wat ik heb geleerd" deel ik mijn persoonlijke ervaringen en lessen die ik heb geleerd tijdens mijn proces.
 <p>
 
 <br>
@@ -7,31 +7,9 @@ Lorem ipsum sit dolor amet.
 <br>
 <br>
 
-<h4> 1 </h4>
-<h2> Naam Geleerd
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
-<h4> 2 </h4>
-<h2> Naam Geleerd
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
-<h4> 3 </h4>
-<h2> Naam Geleerd
-<p> Lorem ipsum sit dolor amet. </p>
+<h4> Week 4, Wat ik heb geleerd 1 </h4>
+<h2> Grid, kan efficiënter zijn voor het centreren op beide assen </h2>
+<p> Door samen met Sanne de standaard voor de looping van de achtbaan op te bouwen, kwam ik interessante CSS-regels tegen in zijn code. Zo maakte ik bijvoorbeeld voorheen gebruik van <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">Flexbox</a> in combinatie met align-items en justify-content om elementen in het midden van de X- en Y-as te centreren. Het scheelt weliswaar één regel, maar door gebruik te maken van <a href="https://css-tricks.com/snippets/css/complete-guide-grid/">CSS Grid</a> in combinatie met place-content: center, bereik je hetzelfde resultaat. </p>
 
 <br>
 
