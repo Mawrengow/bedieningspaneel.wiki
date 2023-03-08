@@ -6,37 +6,12 @@
 <br>
 
 <h4> Week 2, Oplossing 1 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
+<h2> Experimenteren, nu het nog kan </p>
+<p> Ik denk dat het verstandig is om de meerwaarde van experimenteren in te zien, vooral omdat ik tijdens mijn studie nog de mogelijkheid heb om te experimenteren met zaken die later geïmplementeerd worden op het web. Bovendien hangt er momenteel eigenlijk vrij weinig van af, dus ik kan de uitdaging aangaan om een aantal van de elementen zonder gebruik van Illustrator op te bouwen. Het experimenteren zal voornamelijk gericht zijn op HTML en CSS en niet op Illustrator. </p>
 
 <br>
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
-<h4> 2 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
-<h4> 3 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
 
 
 
