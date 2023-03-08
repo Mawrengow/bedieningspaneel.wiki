@@ -6,7 +6,9 @@
 <br>
 
 <h2> Voortgang 3
-<p> Dit is waar we staan, aan het eind van week 4. Ik heb het gehele decor op gebouwd, zo staan de bergen op de achtergrond, het rails van de achtbaan op de achtergrond, de looping en de kar van de achtbaan. Daarnaast heb ik geëxperimenteerd met het animeren van de achtbaan kar en de worm, waardoor ik mij aankomende week kan bezighouden met het animeren en het implementeren van interactie.
+<p> Dit is waar we staan, aan het eind van week 4. Ik heb het gehele decor op gebouwd, zo staan de bergen op de achtergrond, het rails van de achtbaan op de achtergrond, de looping en de kar van de achtbaan. 
+
+Daarnaast heb ik geëxperimenteerd met het animeren van de achtbaan kar en de worm, waardoor ik mij aankomende week kan bezighouden met het animeren en het implementeren van interactie.
 
 <br>
 
