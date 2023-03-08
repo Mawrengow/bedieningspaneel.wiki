@@ -1,5 +1,7 @@
 <p>
-Lorem ipsum sit dolor amet.
+In het hoofdstuk "Breakdown Schets" zal ik de verschillende onderdelen van de achtbaan bespreken en uitleggen hoe ik denk deze met HTML en CSS te kunnen creëren. Om te kunnen beginnen met het ontwerpen, is het essentieel om te weten uit welke onderdelen de achtbaan bestaat en hoe deze is opgebouwd.
+
+Een Breakdown Schets is hierbij een handig hulpmiddel omdat het helpt om te begrijpen welke HTML- en CSS-elementen er nodig zijn om de achtbaan te creëren. Ik zal mijn denkproces en aanpak delen, zodat je een beter inzicht krijgt in mijn werkwijze bij het ontwerpen van de achtbaan.
 <p>
 
 <br>
