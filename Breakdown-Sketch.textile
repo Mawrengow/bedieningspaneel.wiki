@@ -10,7 +10,6 @@ Lorem ipsum sit dolor amet.
 <p> Lorem ipsum sit dolor amet. </p>
 
 <br>
-<br>
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
@@ -22,7 +21,6 @@ Lorem ipsum sit dolor amet.
 <h2> Opgedeeld
 <p> Lorem ipsum sit dolor amet. </p>
 
-<br>
 <br>
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
@@ -41,6 +39,8 @@ Lorem ipsum sit dolor amet.
 <h2> Bergen </h2>
 <p> Lorem ipsum sit dolor amet. </p>
 
+<br>
+
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
 <br>
@@ -50,10 +50,6 @@ Lorem ipsum sit dolor amet.
 <p> Lorem ipsum sit dolor amet. </p>
 
 <br>
-<br>
-
-<h2> Bergen </h2>
-<p> Lorem ipsum sit dolor amet. </p>
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
@@ -62,7 +58,7 @@ Lorem ipsum sit dolor amet.
 <br>
 <br>
 
-<h2>Voorgrond </h2>
+<h2> Voorgrond </h2>
 <p> Lorem ipsum sit dolor amet </p>
 
 <br>
@@ -71,6 +67,8 @@ Lorem ipsum sit dolor amet.
 <h2> Looping </h2>
 <p> Lorem ipsum sit dolor amet. </p>
 
+<br>
+
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
 <br>
@@ -78,6 +76,8 @@ Lorem ipsum sit dolor amet.
 
 <h2> Standaad </h2>
 <p> Lorem ipsum sit dolor amet. </p>
+
+<br>
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
