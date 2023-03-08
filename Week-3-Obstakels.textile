@@ -1,5 +1,5 @@
 <p>
-Lorem ipsum sit dolor amet.
+In het hoofdstuk "Obstakels" beschrijf ik welke uitdagingen ik ben tegengekomen tijdens het ontwerpen en ontwikkelen van mijn project. Ik zal verschillende problemen en moeilijkheden bespreken die ik heb moeten oplossen.
 <p>
 
 <br>
@@ -8,8 +8,10 @@ Lorem ipsum sit dolor amet.
 <br>
 
 <h4> 1 </h4>
-<h2> Naam obstakel
-<p> Lorem ipsum sit dolor amet. </p>
+<h2> CSS Motion Path, is niet responsive.
+<p> Mijn idee was om met CSS 'Motion Path' de kar van de achtbaan over de looping te animeren. Ik had de basis van de looping al getekend met de pen tool in Illustrator en geëxporteerd als SVG. Maar tijdens het animeren van een DIV over het pad van de SVG kwam ik erachter dat dit niet responsive is. 
+
+Het object raakte als het ware uit koers bij het schalen van mijn viewport. Normaal zou dit geen probleem zijn als het 'pad' niet zichtbaar hoefde te zijn, maar in mijn geval wilde ik dat het zichtbaar was hoe de kar van de achtbaan over de rails van de looping bewoog. </p>
 
 <br>
 
