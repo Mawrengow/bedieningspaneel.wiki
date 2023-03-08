@@ -2,7 +2,7 @@
 
 ## Week 1
 1 &nbsp;&nbsp;[Mijn plan]() <br>
-2 &nbsp;&nbsp;[Breakdown sketch]() <br>
+2 &nbsp;&nbsp;[Breakdown sketch](https://github.com/Marengd/bedieningspaneel/wiki/Breakdown-Sketch) <br>
 
 ## Week 2
 1 &nbsp;&nbsp;[Obstakels]() <br>
