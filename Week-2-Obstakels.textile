@@ -6,8 +6,10 @@
 <br>
 
 <h4> Week 2, Obstakel 1 </h4>
-<h2> Naam obstakel
-<p> Lorem ipsum sit dolor amet. </p>
+<h2> Het vermijden, of het aangaan van de uitdaging
+<p> Naar mijn breakdownschets kijkend, leek het mij verstandig om alle elementen, zowel in de voorgrond als de achtergrond, in Illustrator te tekenen en deze vervolgens te exporteren als SVG. Echter, ik kies dan wel voor de veilige route, omdat ik hier al bekend mee ben. 
+
+Daarnaast is het doel van dit project niet alleen het opleveren van een product, maar ook het experimenteren met de nieuwe elementen van CSS. Daarom twijfel ik nog of ik het bij Illustrator zal houden, of dat ik ook de uitdaging zal aangaan om de animatie volledig in CSS te creëren. </p>
 
 <br>
 
