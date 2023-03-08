@@ -10,7 +10,9 @@ Een Breakdown Schets is hierbij een handig hulpmiddel omdat het helpt om te begr
 <br>
 
 <h2> Geheel
-<p> Lorem ipsum sit dolor amet. </p>
+<p> 
+Wanneer ik het geheel overzie, valt mij een aantal zaken op. Zo bestaat het decor uit vier lagen. Op de eerste laag vinden we een egale achtergrond. Op de tweede laag hebben we de bergen. Op de derde laag zien we in de verte een achtbaanbaan en op de vierde laag bevindt zich de looping.
+</p>
 
 <br>
 
