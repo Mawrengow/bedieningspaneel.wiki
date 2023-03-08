@@ -6,8 +6,8 @@
 <br>
 
 <h4> Week 2, Wat ik heb geleerd 1 </h4>
-<h2> Naam Geleerd
-<p> Lorem ipsum sit dolor amet. </p>
+<h2> Animeren, kent geen limiet </h2>
+<p> Eén van de dingen die ik deze week heb geleerd, is dat het creëren van complexe animaties in CSS niet onmogelijk is. Door 'motion path' te gebruiken, kunnen elementen in CSS allerlei mogelijke banen afleggen. Hierdoor hoeven developers niet in alle gevallen afhankelijk te zijn van designers en kunnen ze bepaalde animaties zelf creëren met CSS in plaats van een designer deze te laten animeren in software en deze vervolgens in te laden als bijvoorbeeld een Lottie-animatie. </p>
 
 <br>
 
