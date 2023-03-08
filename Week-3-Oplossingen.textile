@@ -8,8 +8,8 @@ Lorem ipsum sit dolor amet.
 <br>
 
 <h4> 1 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
+<h2> Zonder motion path, met transform
+<p> In week 3 hebben we helaas ontdekt dat het animeren van de achtbaan op het pad van de looping als SVG niet werkt zoals we voor ogen hadden. Daarom heb ik besloten om met 'Transform' een DIV om zijn eigen as te draaien, zodat we zonder motion path toch het gewenste resultaat kunnen bereiken en het effect van een achtbaankar die door een looping rijdt kunnen creëren. </p>
 
 <br>
 
@@ -17,29 +17,6 @@ Lorem ipsum sit dolor amet.
 
 <br>
 <br>
-
-<h4> 2 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
-<h4> 3 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
 
 
 
