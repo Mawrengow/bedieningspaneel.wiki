@@ -1,35 +1,11 @@
-<p>
-Lorem ipsum sit dolor amet.
-<p>
+<p> In het hoofdstuk “Obstakels” beschrijf ik welke uitdagingen ik ben tegengekomen tijdens het ontwerpen en ontwikkelen van mijn project. Ik zal verschillende problemen en moeilijkheden bespreken die ik heb moeten oplossen. </p>
 
 <br>
 <br>
 <br>
 <br>
 
-<h4> 1 </h4>
-<h2> Naam obstakel
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
-<h4> 2 </h4>
-<h2> Naam obstakel
-<p> Lorem ipsum sit dolor amet. </p>
-
-<br>
-
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
-<br>
-<br>
-
-<h4> 3 </h4>
+<h4> Week 2, Obstakel 1 </h4>
 <h2> Naam obstakel
 <p> Lorem ipsum sit dolor amet. </p>
 
