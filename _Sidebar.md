@@ -26,7 +26,7 @@
 2 &nbsp;&nbsp;[Oplossingen]() <br>
 3 &nbsp;&nbsp;[Wat ik heb geleerd]() <br>
 4 &nbsp;&nbsp;[Waar ik trots op ben]() <br>
-5 &nbsp;&nbsp;[Voortgang 3](https://github.com/Marengd/bedieningspaneel/wiki/Voortgang-3) <br>\
+5 &nbsp;&nbsp;[Voortgang 3](https://github.com/Marengd/bedieningspaneel/wiki/Voortgang-3) <br>
 6 &nbsp;&nbsp;[Aankomende uitdagingen]() <br>
 
 ## Week 5
