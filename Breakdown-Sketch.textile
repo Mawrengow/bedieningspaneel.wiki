@@ -64,13 +64,13 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 <br>
 
 <h2> Voorgrond </h2>
-<p>We verdelen het decor in een voorgrond en achtergrond, onder de voorgrond valt de looping en de inhoud van de looping.</p>
+<p>We verdelen het decor in een voorgrond en achtergrond. Onder de voorgrond vallen de looping en de inhoud ervan.</p>
 
 <br>
 <br>
 
 <h2> Looping </h2>
-<p> Lorem ipsum sit dolor amet. </p>
+<p> Verbeterde tekst: De looping kan worden onderverdeeld in twee delen, namelijk de looping zelf en de standaard waar deze op staat. De looping lijkt enige uitdagingen met zich mee te brengen. Zo heeft deze geen perfecte cirkelvorm, maar is deze elliptisch van vorm. Bovendien bestaat de looping uit een binnenste en buitenste ring en is de baan van de looping opgebouwd uit verticale lijnen met gelijke witruimte, die steeds licht gedraaid zijn. </p>
 
 <br>
 
@@ -80,7 +80,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 <br>
 
 <h2> Standaard </h2>
-<p> Lorem ipsum sit dolor amet. </p>
+<p> Op het eerste gezicht lijkt de standaard het meest complex. Zo bestaat deze uit 11 steunpilaren met diagonale spijlen ertussen. Om dit te realiseren met HTML en CSS, zou ik een container kunnen maken met een 'background image' van drie 'repeating linear gradients'. Twee repeating linear gradients voor de spijlen die elkaar doorkruisen en één repeating linear gradient voor de steunpilaren. </p>
 
 <br>
 
