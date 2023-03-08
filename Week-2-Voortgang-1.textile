@@ -6,7 +6,9 @@
 <br>
 
 <h2> Voortgang 1
-<p> Lorem ipsum sit dolor amet. </p>
+<p> Aan het einde van week 1 heb ik experimenteel de voorgrond en achtergrond van het decor uitgewerkt, om te ontdekken welke manier van animeren het best werkt voordat ik de looping tot in detail uitwerk.
+
+Daarnaast heb ik geëxperimenteerd met het animeren in CodePen, zodat ik afzonderlijk van het project kan experimenteren met de elementen die ik wil implementeren. </p>
 
 <br>
 
