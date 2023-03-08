@@ -20,7 +20,7 @@ In het hoofdstuk, "Oplossingen", ga ik dieper in op mogelijke oplossingen voor d
 
 <h4> Week 4, Oplossing 2 </h4>
 <h2> De inham in de standaard met CSS Mask
-<p> Nadat Sanne me had geholpen met het opbouwen van de standaard voor de looping, herinnerde hij me eraan dat ik dezelfde techniek kan gebruiken om de inham in de standaard te creëren, die even groot moet zijn als de radius van de looping. Aangezien ik al eerder met <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/mask">CSS Mask</a> heb gewerkt, wist ik precies wat ik moest doen. </p>
+<p> Nadat Sanne me had geholpen met het opbouwen van de standaard voor de looping, herinnerde hij me eraan dat ik dezelfde techniek kan gebruiken om de inham in de standaard te creëren, die even groot moet zijn als de radius van de looping. Aangezien ik al eerder met CSS Mask heb gewerkt, wist ik precies wat ik moest doen. </p>
 
 <br>
 
