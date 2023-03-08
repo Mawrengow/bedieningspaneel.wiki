@@ -7,9 +7,9 @@ Lorem ipsum sit dolor amet.
 <br>
 <br>
 
-<h4> 1 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
+<h4> Week 4, Oplossing 1 </h4>
+<h2> De standaard van de looping opbouwen met een hulplijn
+<p> Aangezien het mij na drie pogingen niet gelukt was, heb ik Sanne om hulp gevraagd bij het opzetten van de standaard voor de looping met behulp van gradiënts. Ondanks dat de deconstructie van de standaard klopte en Sanne erin geslaagd is om het gewenste resultaat te behalen met behulp van vier gradients, had ik dit zonder hulp niet voor elkaar gekregen. </p>
 
 <br>
 
@@ -19,8 +19,8 @@ Lorem ipsum sit dolor amet.
 <br>
 
 <h4> 2 </h4>
-<h2> Naam Oplossing
-<p> Lorem ipsum sit dolor amet. </p>
+<h2> De inham in de standaard met CSS Mask
+<p> Nadat Sanne me had geholpen met het opbouwen van de standaard voor de looping, herinnerde hij me eraan dat ik dezelfde techniek kan gebruiken om de inham in de standaard te creëren, die even groot moet zijn als de radius van de looping. Aangezien ik al eerder met <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/mask">CSS Mask</a> heb gewerkt, wist ik precies wat ik moest doen. </p>
 
 <br>
 
