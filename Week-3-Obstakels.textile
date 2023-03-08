@@ -1,6 +1,4 @@
-<p>
-In het hoofdstuk "Obstakels" beschrijf ik welke uitdagingen ik ben tegengekomen tijdens het ontwerpen en ontwikkelen van mijn project. Ik zal verschillende problemen en moeilijkheden bespreken die ik heb moeten oplossen.
-<p>
+<p> In het hoofdstuk "Obstakels" beschrijf ik welke uitdagingen ik ben tegengekomen tijdens het ontwerpen en ontwikkelen van mijn project. Ik zal verschillende problemen en moeilijkheden bespreken die ik heb moeten oplossen. <p>
 
 <br>
 <br>
