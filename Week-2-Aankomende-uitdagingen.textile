@@ -7,7 +7,9 @@
 
 <h4> Week 2, Aankomende uitdaging 1 </h4>
 <h2> Animeren op paden
-<p> Aan het einde van week 1 heb ik een concept uitgewerkt voor zowel de achtergrond als de voorgrond om te kijken of het eenvoudig is om een element op het pad van een SVG te animeren. Aangezien de looping áardig complex is om als SVG uit te werken, leek het mij verstandig om hiermee te beginnen. Komende week ga ik aan de slag met het 'motion path' om te testen of dit werkt zoals ik voor ogen heb. </p>
+<p> Aan het einde van week 1 heb ik een concept uitgewerkt voor zowel de achtergrond als de voorgrond om te kijken of het eenvoudig is om een element op het pad van een SVG te animeren. 
+
+Aangezien de looping áardig complex is om als SVG uit te werken, leek het mij verstandig om hiermee te beginnen. Komende week ga ik aan de slag met het 'motion path' om te testen of dit werkt zoals ik voor ogen heb. </p>
 
 <br>
 
