@@ -1,6 +1,4 @@
-<p>
-Lorem ipsum sit dolor amet.
-<p>
+<p> In het hoofdstuk “Wat ik heb geleerd” deel ik mijn persoonlijke ervaringen en lessen die ik heb geleerd tijdens mijn proces. <p>
 
 <br>
 <br>
