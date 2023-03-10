@@ -14,7 +14,7 @@ Een Breakdown Schets is hierbij een handig hulpmiddel omdat het helpt om te begr
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_1/week_1_origineel.jpg!
 
 <br>
 <br>
@@ -28,7 +28,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_1/week_1_zwart_wit.jpg!
 
 <br>
 <br>
@@ -46,7 +46,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_1/week_1_bergen_breakdown.jpg!
 
 <br>
 <br>
@@ -56,7 +56,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_1/week_1_rails_breakdown.jpg!
 
 <br>
 <br>
@@ -74,7 +74,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_1/week_1_looping_breakdown.jpg!
 
 <br>
 <br>
@@ -84,7 +84,7 @@ Later in het proces kom ik erachter of deze denkrichting de juiste is, of dat ik
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_1/week_1_standaard_breakdown.jpg!
 
 
 
