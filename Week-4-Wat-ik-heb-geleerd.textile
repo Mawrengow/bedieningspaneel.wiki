@@ -13,7 +13,12 @@ In het hoofdstuk "Wat ik heb geleerd" deel ik mijn persoonlijke ervaringen en le
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+```
+display: grid;
+
+place-content: center;
+
+```
 
 <br>
 <br>
