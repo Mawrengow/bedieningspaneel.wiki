@@ -12,7 +12,7 @@ Daarnaast heb ik geëxperimenteerd met het animeren in CodePen, zodat ik afzonde
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week-2-stand-van-zaken.png!
 
 <br>
 <br>
