@@ -13,12 +13,12 @@ Hierdoor heb ik de technische uitdaging kunnen overwinnen en mijn vaardigheden o
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_3/week_3_waar_ik_trots_op_ben_1.png!
 
 <a href="https://codepen.io/marengd/pen/zYJqmzK">Opbouw Looping 1</a>
 
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_3/week_3_waar_ik_trots_op_ben_2.png!
 
 <a href="https://codepen.io/marengd/pen/WNgxoVN">Opbouw Looping 2</a>
 
