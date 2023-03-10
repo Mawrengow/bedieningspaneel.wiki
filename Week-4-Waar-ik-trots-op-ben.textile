@@ -18,6 +18,11 @@ Zo had ik er bijvoorbeeld voor kunnen kiezen om de gehele looping te tekenen in 
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
+<a href="https://codepen.io/marengd/pen/ExeyboE">Standaard Achtbaan 1</a>
+
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+<a href="https://codepen.io/marengd/pen/zYJKGPv">Standaard Achtbaan 2</a>
+
 <br>
 <br>
 
@@ -28,7 +33,9 @@ Zo had ik er bijvoorbeeld voor kunnen kiezen om de gehele looping te tekenen in 
 <br>
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+<a href="https://codepen.io/marengd/pen/mdGRbaM">Statische Worm Div</a>
 
+!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 <a href="https://codepen.io/marengd/pen/BaORKLj">Organische Animatie Worm</a>
 
 <br>
