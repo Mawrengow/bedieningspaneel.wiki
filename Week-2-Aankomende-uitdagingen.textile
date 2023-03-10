@@ -13,7 +13,7 @@ Aangezien de looping áardig complex is om als SVG uit te werken, leek het mij v
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+<a href="https://codepen.io/marengd/pen/xxaVYYL">Looping SVG</a>
 
 <br>
 <br>
