@@ -13,7 +13,7 @@ Daarnaast is het doel van dit project niet alleen het opleveren van een product,
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+!https://github.com/Marengd/bedieningspaneel/blob/main/docs/assets/images/week_1/week_1_zwart_wit.jpg!
 
 <br>
 <br>
