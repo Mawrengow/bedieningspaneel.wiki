@@ -13,8 +13,6 @@ In het hoofdstuk "Obstakels" beschrijf ik welke uitdagingen ik ben tegengekomen 
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
-
 <br>
 <br>
 
@@ -24,7 +22,7 @@ In het hoofdstuk "Obstakels" beschrijf ik welke uitdagingen ik ben tegengekomen 
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+<a href="https://codepen.io/marengd/pen/PodWjwQ">Poging 1</a>
 
 <br>
 <br>
