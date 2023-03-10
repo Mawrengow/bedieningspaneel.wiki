@@ -22,7 +22,7 @@
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+<a href="https://codepen.io/marengd/pen/zYJKGPv">Sanne Hulp</a>
 
 <br>
 <br>
