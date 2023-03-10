@@ -1,5 +1,4 @@
 <p>
-Lorem ipsum sit dolor amet.
 <p>
 
 <br>
