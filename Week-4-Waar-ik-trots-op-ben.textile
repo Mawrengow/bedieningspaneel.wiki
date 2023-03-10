@@ -29,7 +29,7 @@ Zo had ik er bijvoorbeeld voor kunnen kiezen om de gehele looping te tekenen in 
 
 !https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
 
-<a href="https://codepen.io/marengd/pen/BaORKLj">Organische Animatie Worm"</a>
+<a href="https://codepen.io/marengd/pen/BaORKLj">Organische Animatie Worm</a>
 
 <br>
 <br>
