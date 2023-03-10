@@ -11,7 +11,9 @@
 
 <br>
 
-!https://via.placeholder.com/1920x1080.png?text=Placeholder+Image!
+<a href="https://codepen.io/marengd/pen/dyqoZNG"> Animatie Experiment 1</a>
+<a href="https://codepen.io/marengd/pen/xxaGXzm"> Animatie Experiment 2</a>
+<a href="https://codepen.io/marengd/pen/abaOVXd"> Animatie Experiment 3</a>
 
 <br>
 <br>
